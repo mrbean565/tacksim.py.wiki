@@ -8,7 +8,7 @@ from TrackSim import TrackSim
 tracksim = TrackSim("API-KEY-HERE")
 ```
 
-Wicked! Now that you have initialized a new TrackSim class, you can do everything else... As long as the key is correct 
+Wicked! Now that you have initialised a new TrackSim class, you can do everything else... As long as the key is correct 
 
 You can check if it's correct by calling [`.company()`](https://github.com/itzJOHv/tracksim.js/blob/master/src/lib/TrackSim.ts#L38), that will give you some details about your VTC.
 ```py
